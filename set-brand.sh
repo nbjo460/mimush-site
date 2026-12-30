@@ -16,3 +16,4 @@ PY
 done
 printf '%s' "$NEW" > .brand
 echo "brand set to: $NEW"
+echo "note: og-image.png still shows the old name — regenerate it from a screenshot of the live hero."
