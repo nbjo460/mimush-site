@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nbjo460.github.io/mimush-site/sitemap.xml
+Sitemap: https://tizmur.com/sitemap.xml
