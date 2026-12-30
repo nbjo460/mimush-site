@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__BRAND__ | בניית אתרים, חנויות, מערכות ואפליקציות לעסקים</title>
+<meta name="description" content="פיתוח תוכנה בהתאמה לעסקים: אתר שמביא לקוחות, חנות אונליין, מערכת ניהול, בוט לוואטסאפ ואוטומציות. מהראש למסך — שיחת אפיון ראשונה בחינם.">
+<link rel="canonical" href="__BASE_URL__/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="__BRAND__">
+<meta property="og:title" content="__BRAND__ | בניית אתרים, חנויות, מערכות ואפליקציות לעסקים">
+<meta property="og:description" content="כמה זמן הרעיון הזה יושב לכם בראש? בואו נעביר אותו מהראש למסך. פיתוח בהתאמה אישית, שיחת אפיון ראשונה בחינם.">
+<meta property="og:url" content="__BASE_URL__/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="__BRAND__ | פיתוח תוכנה לעסקים">
+<meta name="twitter:description" content="אתר, חנות, מערכת, אפליקציה ואוטומציה — מהראש למסך.">
+<meta name="theme-color" content="#12302a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312302a'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23ffd400'%3E%D7%9E%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#12302a; --ink-2:#1b4339; --paper:#faf7f0; --card:#ffffff;
+  --yellow:#ffd400; --yellow-deep:#f0c400; --muted:#5d6b66; --line:#e3ded2;
+  --radius:18px; --wrap:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Rubik,Arial,"Noto Sans Hebrew",sans-serif;
+  font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,6vw,3.6rem);font-weight:800}
+h2{font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:800}
+h3{font-size:1.15rem;font-weight:700}
+p{margin:0 0 1em}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.skip{position:absolute;right:-9999px}
+.skip:focus{right:12px;top:12px;background:var(--yellow);padding:10px 16px;border-radius:10px;z-index:100}
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(18,48,42,.96);backdrop-filter:blur(8px);color:#fff}
+.bar{display:flex;align-items:center;gap:16px;min-height:64px}
+.logo{font-weight:800;font-size:1.15rem;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo span.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--yellow);color:var(--ink);font-weight:800}
+nav.main{margin-inline-start:auto;display:flex;gap:22px;align-items:center}
+nav.main a{color:#e8efe9;text-decoration:none;font-size:.95rem}
+nav.main a:hover{color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;gap:10px;justify-content:center;
+  background:var(--yellow);color:var(--ink);text-decoration:none;font-weight:800;
+  padding:14px 22px;border-radius:999px;border:2px solid var(--yellow);transition:transform .12s ease,background .12s ease}
+.btn:hover{background:var(--yellow-deep);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn.small{padding:10px 16px;font-size:.95rem}
+@media (max-width:760px){nav.main{display:none}}
+/* hero */
+.hero{background:
+  radial-gradient(1200px 500px at 80% -10%, #1d4a40 0%, transparent 60%),
+  var(--ink);color:#fff;padding:clamp(48px,9vw,96px) 0 clamp(40px,7vw,72px)}
+.hero .kicker{color:var(--yellow);font-weight:800;letter-spacing:.02em;margin-bottom:14px}
+.hero h1{max-width:16ch}
+.hero .lead{font-size:clamp(1.05rem,2.2vw,1.3rem);color:#dbe6df;max-width:52ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px;align-items:center}
+.phone{color:#fff;text-decoration:none;font-weight:800;font-size:1.25rem;direction:ltr;unicode-bidi:isolate}
+.phone:hover{color:var(--yellow)}
+.trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);color:#cfdcd4;font-size:.95rem}
+.trust b{color:#fff}
+/* sections */
+section{padding:clamp(44px,7vw,80px) 0}
+.section-head{max-width:62ch;margin-bottom:32px}
+.section-head p{color:var(--muted)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card h3{margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.card .ico{width:44px;height:44px;border-radius:12px;background:#fff6cc;color:var(--ink);display:grid;place-items:center;font-weight:800;margin-bottom:14px}
+.dark{background:var(--ink);color:#fff}
+.dark .section-head p{color:#c9d7d0}
+.dark .card{background:#183b33;border-color:#2a5047;color:#fff}
+.dark .card p{color:#c9d7d0}
+.steps{counter-reset:s;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;inset-inline-start:22px;
+  width:34px;height:34px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font-weight:800}
+.step h3{margin-top:8px}
+.step p{color:var(--muted);margin:0;font-size:.98rem}
+/* why */
+.why{display:grid;gap:26px;grid-template-columns:1.1fr .9fr;align-items:center}
+@media (max-width:820px){.why{grid-template-columns:1fr}}
+.quote{background:#fff6cc;border-radius:var(--radius);padding:26px;font-weight:700;font-size:1.15rem;color:var(--ink)}
+.quote small{display:block;font-weight:500;font-size:.95rem;color:#6a5c1e;margin-top:10px}
+ul.checks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ul.checks li{position:relative;padding-inline-start:34px}
+ul.checks li::before{content:"✓";position:absolute;inset-inline-start:0;top:1px;width:24px;height:24px;border-radius:50%;
+  background:var(--yellow);color:var(--ink);display:grid;place-items:center;font-weight:800;font-size:.85rem}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";float:left;font-weight:800;color:var(--muted)}
+details[open] summary::after{content:"–"}
+details p{margin:12px 0 0;color:var(--muted)}
+/* contact */
+.contact{background:var(--ink);color:#fff;border-radius:24px;padding:clamp(28px,5vw,52px);display:grid;gap:26px;grid-template-columns:1.2fr .8fr;align-items:center}
+@media (max-width:820px){.contact{grid-template-columns:1fr}}
+.contact h2{margin-bottom:12px}
+.contact p{color:#c9d7d0;margin:0}
+footer.site{padding:34px 0;color:var(--muted);font-size:.92rem}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+footer.site a{color:var(--ink);text-decoration:none}
+footer.site a:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "__BRAND__",
+  "alternateName": "מנחם מענדל ירחי",
+  "description": "פיתוח תוכנה בהתאמה אישית לעסקים: אתרים, חנויות אונליין, מערכות ניהול, אפליקציות, בוטים לוואטסאפ ואוטומציות.",
+  "url": "__BASE_URL__/",
+  "telephone": "+972556678789",
+  "founder": {"@type": "Person", "name": "מנחם מענדל ירחי", "jobTitle": "מפתח תוכנה"},
+  "areaServed": {"@type": "Country", "name": "Israel"},
+  "knowsLanguage": ["he", "en"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "שירותי פיתוח",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "בניית אתרים לעסקים"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "חנות אונליין"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "מערכת ניהול לעסק"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "אפליקציה לעסק"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "בוט לוואטסאפ"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "אוטומציה עסקית"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "חיבור בין מערכות"}}
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "כמה עולה לבנות אתר או מערכת?", "acceptedAnswer": {"@type": "Answer", "text": "תלוי בהיקף. אחרי שיחת אפיון קצרה תקבלו הצעה עם מחיר סגור, בלי הפתעות בהמשך."}},
+    {"@type": "Question", "name": "כמה זמן לוקח פרויקט?", "acceptedAnswer": {"@type": "Answer", "text": "אתר תדמית: ימים בודדים. חנות, מערכת או אפליקציה: כמה שבועות, בעבודה בשלבים שרואים אותה."}},
+    {"@type": "Question", "name": "אני לא מבין בטכנולוגיה. זו בעיה?", "acceptedAnswer": {"@type": "Answer", "text": "לא. אני מתרגם את הצרכים של העסק לפתרון, ומסביר הכל בעברית פשוטה — בלי ז'רגון."}},
+    {"@type": "Question", "name": "האתר יופיע בגוגל?", "acceptedAnswer": {"@type": "Answer", "text": "האתר נבנה עם יסודות SEO: מהירות, מבנה נכון, כותרות, תוכן ומילות מפתח. קידום בגוגל הוא תהליך שנמשך לאורך זמן, לא קסם של יום."}},
+    {"@type": "Question", "name": "אפשר לשנות או להוסיף דברים אחר כך?", "acceptedAnswer": {"@type": "Answer", "text": "כן. הפרויקט נבנה כך שאפשר להוסיף עמודים, יכולות וחיבורים בהמשך, בלי לבנות מהתחלה."}},
+    {"@type": "Question", "name": "אתם עובדים גם מחוץ לעיר שלי?", "acceptedAnswer": {"@type": "Answer", "text": "כן. העבודה מרחוק בכל הארץ: פגישות בוידאו, וכל מה שצריך עובר בדיגיטל."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">דלג לתוכן</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="/"><span class="mark">מ</span> __BRAND__</a>
+    <nav class="main" aria-label="ניווט ראשי">
+      <a href="#services">שירותים</a>
+      <a href="#how">איך זה עובד</a>
+      <a href="#why">למה אני</a>
+      <a href="#faq">שאלות נפוצות</a>
+    </nav>
+    <a class="btn small" href="https://wa.me/972556678789?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%A0%D7%97%D7%9D%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C" rel="noopener">וואטסאפ</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="kicker">פיתוח תוכנה בהתאמה אישית</div>
+      <h1>כמה זמן הרעיון הזה יושב לכם בראש?</h1>
+      <p class="lead">בואו נעביר אותו מהראש למסך. אני בונה לעסקים אתרים, חנויות, מערכות ואפליקציות — ומי שעונה לכם הוא מי שבונה לכם.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/972556678789?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%A0%D7%97%D7%9D%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C" rel="noopener">שלחו הודעה בוואטסאפ</a>
+        <a class="phone" href="tel:+972556678789">055-667-8789</a>
+      </div>
+      <div class="trust">
+        <span><b>שיחת אפיון ראשונה</b> — בחינם</span>
+        <span><b>מחיר סגור</b> לפני שמתחילים</span>
+        <span><b>עבודה מרחוק</b> בכל הארץ</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>מה אפשר לבנות</h2>
+        <p>לא רשימת טכנולוגיות — מה זה עושה בשביל העסק שלכם.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">א</div>
+          <h3>אתר שמביא לקוחות</h3>
+          <p>אתר מהיר שמסביר מה אתם עושים, ומופיע בגוגל כשאיש מחפש את השירות שלכם.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">ח</div>
+          <h3>חנות שמוכרת בשבילכם</h3>
+          <p>הלקוח בוחר, משלם ומקבל אישור — וההזמנה מגיעה אליכם מסודרת, בלי טלפונים.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">מ</div>
+          <h3>כל העסק במקום אחד</h3>
+          <p>לקוחות, מלאי, הזמנות ודוחות על מסך אחד, במקום שלושה אקסלים ופתקים.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">ו</div>
+          <h3>מענה אוטומטי בוואטסאפ</h3>
+          <p>עונה ללקוחות בשבילכם, אוסף פרטים וקובע פגישות — גם כשאתם באמצע עבודה.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">א</div>
+          <h3>אוטומציה שחוסכת שעות</h3>
+          <p>תזכורות, חשבוניות והעברת נתונים בין מערכות קורות לבד, בלי שתזכרו לעשות אותן.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">פ</div>
+          <h3>תוכנה ואפליקציה משלכם</h3>
+          <p>כשהפתרון המדף לא מתאים: כלי שנבנה בדיוק לעבודה שלכם, ועובד מהטלפון.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">ח</div>
+          <h3>חיבור בין המערכות</h3>
+          <p>המערכות שלכם מדברות אחת עם השנייה, ואף אחד לא מקליד את אותו נתון פעמיים.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>איך זה עובד</h2>
+        <p>שלושה שלבים, בלי הפתעות באמצע.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>שיחת אפיון</h3>
+          <p>חצי שעה של שיחה. מבינים מה כואב בעסק ומה באמת צריך — ולא מה שנשמע מרשים.</p>
+        </div>
+        <div class="step">
+          <h3>אפיון ומחיר</h3>
+          <p>מקבלים מסמך קצר: מה נבנה, באיזה סדר, כמה זמן וכמה זה עולה. מחיר סגור.</p>
+        </div>
+        <div class="step">
+          <h3>בנייה והשקה</h3>
+          <p>עובדים בשלבים ואתם רואים התקדמות. בסוף מקבלים מוצר עובד, ולמידה קצרה על איך להשתמש.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap why">
+      <div>
+        <h2>למה אני</h2>
+        <ul class="checks">
+          <li><b>מי שעונה לכם הוא מי שבונה לכם.</b> אין מוקד, אין נציגים ואין "אני אעביר למחלקה".</li>
+          <li><b>שנים של פיתוח במסגרת צבאית</b> — מערכות שבהן טעות עולה ביוקר.</li>
+          <li><b>מדברים בשפה של העסק</b>, לא בז'רגון של מפתחים.</li>
+          <li><b>פרויקט קטן או גדול</b> — אותה אחריות על התוצאה.</li>
+        </ul>
+      </div>
+      <div class="quote">
+        "נדבר, ואתם תחליטו."
+        <small>שיחת אפיון ראשונה בחינם, בלי התחייבות. אם זה לא מתאים — תדעו את זה בשיחה, לא אחרי חודש.</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>שאלות נפוצות</h2>
+        <p>הדברים ששואלים אותי לפני שמתחילים.</p>
+      </div>
+      <details>
+        <summary>כמה עולה לבנות אתר או מערכת?</summary>
+        <p>תלוי בהיקף. אחרי שיחת אפיון קצרה תקבלו הצעה עם מחיר סגור, בלי הפתעות בהמשך.</p>
+      </details>
+      <details>
+        <summary>כמה זמן לוקח פרויקט?</summary>
+        <p>אתר תדמית: ימים בודדים. חנות, מערכת או אפליקציה: כמה שבועות, בעבודה בשלבים שרואים אותה.</p>
+      </details>
+      <details>
+        <summary>אני לא מבין בטכנולוגיה. זו בעיה?</summary>
+        <p>לא. אני מתרגם את הצרכים של העסק לפתרון, ומסביר הכל בעברית פשוטה — בלי ז'רגון.</p>
+      </details>
+      <details>
+        <summary>האתר יופיע בגוגל?</summary>
+        <p>האתר נבנה עם יסודות SEO: מהירות, מבנה נכון, כותרות, תוכן ומילות מפתח. קידום בגוגל הוא תהליך שנמשך לאורך זמן, לא קסם של יום.</p>
+      </details>
+      <details>
+        <summary>אפשר לשנות או להוסיף דברים אחר כך?</summary>
+        <p>כן. הפרויקט נבנה כך שאפשר להוסיף עמודים, יכולות וחיבורים בהמשך, בלי לבנות מהתחלה.</p>
+      </details>
+      <details>
+        <summary>אתם עובדים גם מחוץ לעיר שלי?</summary>
+        <p>כן. העבודה מרחוק בכל הארץ: פגישות בוידאו, וכל מה שצריך עובר בדיגיטל.</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>יש לכם רעיון? בואו ניתן לו צורה.</h2>
+          <p>כתבו לי בוואטסאפ משפט אחד על מה שאתם צריכים — ואחזור אליכם עם שאלות קצרות ומועד לשיחה.</p>
+        </div>
+        <div class="cta-row" style="margin:0">
+          <a class="btn" href="https://wa.me/972556678789?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%A0%D7%97%D7%9D%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C" rel="noopener">פתיחת שיחה בוואטסאפ</a>
+          <a class="phone" href="tel:+972556678789">055-667-8789</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 __BRAND__ · מנחם מענדל ירחי</span>
+    <span><a href="tel:+972556678789">055-667-8789</a> · <a href="https://wa.me/972556678789" rel="noopener">וואטסאפ</a></span>
+  </div>
+</footer>
+</body>
+</html>
