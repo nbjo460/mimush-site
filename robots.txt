@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tizmur.com/sitemap.xml
+Sitemap: https://mivdok.com/sitemap.xml
